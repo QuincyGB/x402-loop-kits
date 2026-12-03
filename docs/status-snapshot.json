@@ -1,6 +1,6 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-03T21:56:15.094823+00:00",
+ "generated_at": "2026-12-03T23:56:21.961939+00:00",
  "summary": "61/61 routes OK, 5/5 services OK",
  "services": [
   {
@@ -26,7 +26,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187261+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 11076 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 11080 chars)"
     },
     {
      "route": "/v1/pre-trade",
