@@ -1,6 +1,6 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-06T05:54:09.834528+00:00",
+ "generated_at": "2026-12-06T05:56:12.039875+00:00",
  "summary": "70/70 routes OK, 5/5 services OK",
  "services": [
   {
@@ -61,8 +61,8 @@
      "price": "$0.03",
      "status": "OK",
      "checker_class": "OK",
-     "since": "2026-12-06T06:02:56.711380+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 14164 chars)"
+     "since": "2026-12-06T06:07:27.296577+00:00",
+     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 14168 chars)"
     }
    ]
   },
@@ -160,7 +160,7 @@
      "price": "$0.1",
      "status": "OK",
      "checker_class": "OK",
-     "since": "2026-12-06T06:02:56.711065+00:00",
+     "since": "2026-12-06T06:07:27.296248+00:00",
      "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 4956 chars)"
     },
     {
@@ -196,7 +196,7 @@
      "price": "$0.5",
      "status": "OK",
      "checker_class": "OK",
-     "since": "2026-12-06T06:02:56.711090+00:00",
+     "since": "2026-12-06T06:07:27.296272+00:00",
      "detail": "402, Base accept OK (500000 units to payTo) (PAYMENT-REQUIRED header 4624 chars)"
     },
     {
@@ -214,7 +214,7 @@
      "price": "$0.05",
      "status": "OK",
      "checker_class": "OK",
-     "since": "2026-12-06T06:02:56.711101+00:00",
+     "since": "2026-12-06T06:07:27.296282+00:00",
      "detail": "402, Base accept OK (50000 units to payTo) (PAYMENT-REQUIRED header 5104 chars)"
     },
     {
@@ -403,7 +403,7 @@
      "price": "$0.25",
      "status": "OK",
      "checker_class": "OK",
-     "since": "2026-12-06T06:02:56.711216+00:00",
+     "since": "2026-12-06T06:07:27.296389+00:00",
      "detail": "402, Base accept OK (250000 units to payTo) (PAYMENT-REQUIRED header 5800 chars)"
     },
     {
@@ -511,7 +511,7 @@
      "price": "$0.03",
      "status": "OK",
      "checker_class": "OK",
-     "since": "2026-12-06T06:02:56.711279+00:00",
+     "since": "2026-12-06T06:07:27.296450+00:00",
      "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 4772 chars)"
     },
     {
