@@ -1,7 +1,7 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-06T03:59:10.818962+00:00",
- "summary": "61/61 routes OK, 5/5 services OK",
+ "generated_at": "2026-12-06T05:46:13.196492+00:00",
+ "summary": "64/64 routes OK, 5/5 services OK",
  "services": [
   {
    "name": "Token Verdict",
@@ -623,6 +623,15 @@
      "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 9844 chars)"
     },
     {
+     "route": "/v1/approval-watch",
+     "url": "https://lock-smith-production.up.railway.app/v1/approval-watch",
+     "price": "$0.03",
+     "status": "OK",
+     "checker_class": "OK",
+     "since": "2026-12-06T05:52:11.208763+00:00",
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 9188 chars)"
+    },
+    {
      "route": "/v1/audit",
      "url": "https://lock-smith-production.up.railway.app/v1/audit",
      "price": "$0.10",
@@ -639,6 +648,24 @@
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.186920+00:00",
      "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 8544 chars)"
+    },
+    {
+     "route": "/v1/contract-watch",
+     "url": "https://lock-smith-production.up.railway.app/v1/contract-watch",
+     "price": "$0.03",
+     "status": "OK",
+     "checker_class": "OK",
+     "since": "2026-12-06T05:52:11.208790+00:00",
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 7300 chars)"
+    },
+    {
+     "route": "/v1/re-audit",
+     "url": "https://lock-smith-production.up.railway.app/v1/re-audit",
+     "price": "$0.05",
+     "status": "OK",
+     "checker_class": "OK",
+     "since": "2026-12-06T05:52:11.208798+00:00",
+     "detail": "402, Base accept OK (50000 units to payTo) (PAYMENT-REQUIRED header 8728 chars)"
     }
    ]
   }
