@@ -1,7 +1,7 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-07T03:56:30.965233+00:00",
- "summary": "70/70 routes OK, 5/5 services OK, 1 HEADER-WARN",
+ "generated_at": "2026-12-07T05:56:17.285519+00:00",
+ "summary": "71/71 routes OK, 5/5 services OK",
  "services": [
   {
    "name": "Token Verdict",
@@ -35,7 +35,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187266+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 15544 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 10732 chars)"
     },
     {
      "route": "/v1/second-opinion",
@@ -152,7 +152,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.186933+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5260 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5356 chars)"
     },
     {
      "route": "/v1/alert-pack",
@@ -170,7 +170,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.186938+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6780 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6876 chars)"
     },
     {
      "route": "/v1/card-smith",
@@ -179,7 +179,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.186944+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5332 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5428 chars)"
     },
     {
      "route": "/v1/counterparty-report",
@@ -188,7 +188,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.186950+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 7068 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 7164 chars)"
     },
     {
      "route": "/v1/counterparty-report/batch",
@@ -197,7 +197,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-06T06:11:16.021627+00:00",
-     "detail": "402, Base accept OK (500000 units to payTo) (PAYMENT-REQUIRED header 6180 chars)"
+     "detail": "402, Base accept OK (500000 units to payTo) (PAYMENT-REQUIRED header 6276 chars)"
     },
     {
      "route": "/v1/counterparty-report/deep",
@@ -206,7 +206,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.186956+00:00",
-     "detail": "402, Base accept OK (250000 units to payTo) (PAYMENT-REQUIRED header 7548 chars)"
+     "detail": "402, Base accept OK (250000 units to payTo) (PAYMENT-REQUIRED header 7644 chars)"
     },
     {
      "route": "/v1/counterparty-report/refresh",
@@ -215,7 +215,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-06T06:11:16.021638+00:00",
-     "detail": "402, Base accept OK (50000 units to payTo) (PAYMENT-REQUIRED header 6632 chars)"
+     "detail": "402, Base accept OK (50000 units to payTo) (PAYMENT-REQUIRED header 6724 chars)"
     },
     {
      "route": "/v1/counterparty-watch",
@@ -224,7 +224,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.186961+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 4688 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 4784 chars)"
     },
     {
      "route": "/v1/due-diligence-pack",
@@ -233,7 +233,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.186967+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 5936 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 6032 chars)"
     },
     {
      "route": "/v1/entitlement-pack",
@@ -260,7 +260,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.186983+00:00",
-     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 6036 chars)"
+     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 6128 chars)"
     },
     {
      "route": "/v1/flagged-paytos",
@@ -269,7 +269,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.186989+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5556 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5648 chars)"
     },
     {
      "route": "/v1/fleet-check",
@@ -278,7 +278,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.186995+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 9340 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 9436 chars)"
     },
     {
      "route": "/v1/fleet-check/pack",
@@ -314,7 +314,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187016+00:00",
-     "detail": "402, Base accept OK (1000 units to payTo) (PAYMENT-REQUIRED header 5340 chars)"
+     "detail": "402, Base accept OK (1000 units to payTo) (PAYMENT-REQUIRED header 5436 chars)"
     },
     {
      "route": "/v1/grade-my-stall",
@@ -323,7 +323,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187034+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5280 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5376 chars)"
     },
     {
      "route": "/v1/guard",
@@ -332,7 +332,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187039+00:00",
-     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 5228 chars)"
+     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 5320 chars)"
     },
     {
      "route": "/v1/index/changes",
@@ -341,7 +341,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187054+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 6668 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 6760 chars)"
     },
     {
      "route": "/v1/index/history",
@@ -350,7 +350,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187059+00:00",
-     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 7500 chars)"
+     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 7596 chars)"
     },
     {
      "route": "/v1/job-scout",
@@ -359,7 +359,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187065+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5748 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5840 chars)"
     },
     {
      "route": "/v1/ledger-dataset",
@@ -368,7 +368,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187070+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 9940 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 10036 chars)"
     },
     {
      "route": "/v1/ledger-dataset/full",
@@ -377,7 +377,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187076+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 9616 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 9708 chars)"
     },
     {
      "route": "/v1/liquidity-check",
@@ -386,7 +386,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187081+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 6060 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 6156 chars)"
     },
     {
      "route": "/v1/orchestrate",
@@ -395,7 +395,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187087+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 6260 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 6352 chars)"
     },
     {
      "route": "/v1/orchestrate/deep",
@@ -404,7 +404,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-06T06:11:16.021753+00:00",
-     "detail": "402, Base accept OK (250000 units to payTo) (PAYMENT-REQUIRED header 7108 chars)"
+     "detail": "402, Base accept OK (250000 units to payTo) (PAYMENT-REQUIRED header 7576 chars)"
     },
     {
      "route": "/v1/page-metadata",
@@ -413,7 +413,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187092+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5664 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5760 chars)"
     },
     {
      "route": "/v1/page-to-markdown",
@@ -422,7 +422,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187097+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 4680 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 4772 chars)"
     },
     {
      "route": "/v1/page-to-markdown/batch",
@@ -431,7 +431,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187103+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5508 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5604 chars)"
     },
     {
      "route": "/v1/payto-pin/verify",
@@ -440,7 +440,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187108+00:00",
-     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 6188 chars)"
+     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 6280 chars)"
     },
     {
      "route": "/v1/physical",
@@ -449,7 +449,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187114+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5164 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5260 chars)"
     },
     {
      "route": "/v1/pre-trade-guard",
@@ -458,7 +458,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187119+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6988 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 7080 chars)"
     },
     {
      "route": "/v1/pre-trade-pack",
@@ -467,7 +467,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187124+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 5672 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 5764 chars)"
     },
     {
      "route": "/v1/price-check",
@@ -476,7 +476,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187130+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5972 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 6064 chars)"
     },
     {
      "route": "/v1/receipt-verify",
@@ -485,7 +485,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187135+00:00",
-     "detail": "402, Base accept OK (2000 units to payTo) (PAYMENT-REQUIRED header 6816 chars)"
+     "detail": "402, Base accept OK (2000 units to payTo) (PAYMENT-REQUIRED header 6912 chars)"
     },
     {
      "route": "/v1/recheck",
@@ -494,7 +494,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187140+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6368 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 8632 chars)"
     },
     {
      "route": "/v1/recheck/pack",
@@ -512,7 +512,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-06T06:11:16.021818+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 6084 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 8348 chars)"
     },
     {
      "route": "/v1/repo-readme",
@@ -521,7 +521,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187168+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 4684 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 4776 chars)"
     },
     {
      "route": "/v1/repo-vitals",
@@ -530,7 +530,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187173+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5508 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5604 chars)"
     },
     {
      "route": "/v1/sanctions-check",
@@ -539,7 +539,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187178+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5148 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5244 chars)"
     },
     {
      "route": "/v1/score-book",
@@ -548,7 +548,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187183+00:00",
-     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 4560 chars)"
+     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 4656 chars)"
     },
     {
      "route": "/v1/sign-read",
@@ -557,7 +557,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187188+00:00",
-     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 6216 chars)"
+     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 6312 chars)"
     },
     {
      "route": "/v1/toolkit/pack",
@@ -575,7 +575,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187198+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5960 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6056 chars)"
     },
     {
      "route": "/v1/tube-search/batch",
@@ -584,7 +584,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187204+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 6092 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 6188 chars)"
     },
     {
      "route": "/v1/tx-decoder",
@@ -593,7 +593,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187209+00:00",
-     "detail": "402, Base accept OK (2000 units to payTo) (PAYMENT-REQUIRED header 6424 chars)"
+     "detail": "402, Base accept OK (2000 units to payTo) (PAYMENT-REQUIRED header 6516 chars)"
     },
     {
      "route": "/v1/url-unshorten",
@@ -602,7 +602,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187214+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 4960 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5052 chars)"
     },
     {
      "route": "/v1/video-details",
@@ -611,7 +611,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187219+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6620 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6716 chars)"
     },
     {
      "route": "/v1/video-transcript",
@@ -620,7 +620,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187224+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6108 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6200 chars)"
     },
     {
      "route": "/v1/wallet-ping",
@@ -629,7 +629,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187229+00:00",
-     "detail": "402, Base accept OK (1000 units to payTo) (PAYMENT-REQUIRED header 5428 chars)"
+     "detail": "402, Base accept OK (1000 units to payTo) (PAYMENT-REQUIRED header 5520 chars)"
     },
     {
      "route": "/v1/wallet-snapshot",
@@ -638,7 +638,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187250+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6604 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6700 chars)"
     },
     {
      "route": "/v1/wallet-verdict",
@@ -647,7 +647,16 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-11-24T04:11:04.187255+00:00",
-     "detail": "402, Base accept OK (20000 units to payTo) (PAYMENT-REQUIRED header 5804 chars)"
+     "detail": "402, Base accept OK (20000 units to payTo) (PAYMENT-REQUIRED header 5896 chars)"
+    },
+    {
+     "route": "/v1/watch-subscription",
+     "url": "https://stall-row-production.up.railway.app/v1/watch-subscription",
+     "price": "$0.3",
+     "status": "OK",
+     "checker_class": "OK",
+     "since": "2026-12-07T05:58:43.320221+00:00",
+     "detail": "402, Base accept OK (300000 units to payTo) (PAYMENT-REQUIRED header 6116 chars)"
     }
    ]
   },
