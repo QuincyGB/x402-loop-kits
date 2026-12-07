@@ -1,6 +1,6 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-07T09:56:09.058540+00:00",
+ "generated_at": "2026-12-07T13:56:16.438850+00:00",
  "summary": "71/71 routes OK, 5/5 services OK",
  "services": [
   {
@@ -142,7 +142,7 @@
    },
    "dogfood": {
     "status": "OK",
-    "detail": "RouteVerdict verdict=TRUSTED score=90.0 alive=True x402_valid=True"
+    "detail": "RouteVerdict verdict=TRUSTED score=100.0 alive=True x402_valid=True"
    },
    "routes": [
     {
