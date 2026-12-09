@@ -1,6 +1,6 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-09T13:56:22.037393+00:00",
+ "generated_at": "2026-12-09T15:56:16.779124+00:00",
  "summary": "71/71 routes OK, 5/5 services OK",
  "services": [
   {
@@ -2140,126 +2140,6 @@
    "recovered_at": "2026-11-22T14:11:48.364190+00:00",
    "detail": "transport failure: curl exit 52: curl: (52) Empty reply from server",
    "consecutive_failures": 1
-  },
-  {
-   "entity": "dogfood:lock-smith",
-   "kind": "dogfood",
-   "service": "lock-smith",
-   "route": null,
-   "status": "recovered",
-   "first_seen": "2026-11-09T12:00:47.513962+00:00",
-   "last_seen": "2026-11-09T15:06:12.914300+00:00",
-   "recovered_at": "2026-11-09T15:06:12.914300+00:00",
-   "detail": "internal check transport failure: curl exit 28: curl: (28) Connection timed out after 40002 milliseconds",
-   "consecutive_failures": 1
-  },
-  {
-   "entity": "dogfood:stall-row",
-   "kind": "dogfood",
-   "service": "stall-row",
-   "route": null,
-   "status": "recovered",
-   "first_seen": "2026-11-09T12:00:47.513958+00:00",
-   "last_seen": "2026-11-09T15:06:12.914300+00:00",
-   "recovered_at": "2026-11-09T15:06:12.914300+00:00",
-   "detail": "internal check transport failure: curl exit 28: curl: (28) Connection timed out after 40001 milliseconds",
-   "consecutive_failures": 1
-  },
-  {
-   "entity": "dogfood:list-smith",
-   "kind": "dogfood",
-   "service": "list-smith",
-   "route": null,
-   "status": "recovered",
-   "first_seen": "2026-11-09T12:00:47.513953+00:00",
-   "last_seen": "2026-11-09T15:06:12.914300+00:00",
-   "recovered_at": "2026-11-09T15:06:12.914300+00:00",
-   "detail": "internal check transport failure: curl exit 28: curl: (28) Connection timed out after 40001 milliseconds",
-   "consecutive_failures": 1
-  },
-  {
-   "entity": "dogfood:route-verdict",
-   "kind": "dogfood",
-   "service": "route-verdict",
-   "route": null,
-   "status": "recovered",
-   "first_seen": "2026-11-09T12:00:47.513942+00:00",
-   "last_seen": "2026-11-09T15:06:12.914300+00:00",
-   "recovered_at": "2026-11-09T15:06:12.914300+00:00",
-   "detail": "internal check transport failure: curl exit 28: curl: (28) Connection timed out after 40001 milliseconds",
-   "consecutive_failures": 1
-  },
-  {
-   "entity": "dogfood:token-verdict",
-   "kind": "dogfood",
-   "service": "token-verdict",
-   "route": null,
-   "status": "recovered",
-   "first_seen": "2026-11-09T12:00:47.509208+00:00",
-   "last_seen": "2026-11-09T15:06:12.914300+00:00",
-   "recovered_at": "2026-11-09T15:06:12.914300+00:00",
-   "detail": "internal check transport failure: curl exit 28: curl: (28) Connection timed out after 40001 milliseconds",
-   "consecutive_failures": 1
-  },
-  {
-   "entity": "svc:lock-smith",
-   "kind": "svc",
-   "service": "lock-smith",
-   "route": null,
-   "status": "recovered",
-   "first_seen": "2026-11-09T11:53:22.282642+00:00",
-   "last_seen": "2026-11-09T15:06:12.914300+00:00",
-   "recovered_at": "2026-11-09T15:06:12.914300+00:00",
-   "detail": "/health transport failure: curl exit 28: curl: (28) Connection timed out after 40002 milliseconds; /openapi.json transport failure: curl exit 28: curl: (28) Connection timed out after 40001 milliseconds; /.well-known/x402 transport failure: curl exit 28: curl: (28) Connection timed out after 40001 milliseconds; discovery doc unusable \u2014 route list unknown",
-   "consecutive_failures": 1
-  },
-  {
-   "entity": "svc:stall-row",
-   "kind": "svc",
-   "service": "stall-row",
-   "route": null,
-   "status": "recovered",
-   "first_seen": "2026-11-09T11:53:22.282612+00:00",
-   "last_seen": "2026-11-09T15:06:12.914300+00:00",
-   "recovered_at": "2026-11-09T15:06:12.914300+00:00",
-   "detail": "/health transport failure: curl exit 28: curl: (28) Connection timed out after 40002 milliseconds; /openapi.json transport failure: curl exit 28: curl: (28) Connection timed out after 40001 milliseconds; /.well-known/x402 transport failure: curl exit 28: curl: (28) Connection timed out after 40002 milliseconds; discovery doc unusable \u2014 route list unknown",
-   "consecutive_failures": 1
-  },
-  {
-   "entity": "svc:list-smith",
-   "kind": "svc",
-   "service": "list-smith",
-   "route": null,
-   "status": "recovered",
-   "first_seen": "2026-11-09T11:53:22.282607+00:00",
-   "last_seen": "2026-11-09T15:06:12.914300+00:00",
-   "recovered_at": "2026-11-09T15:06:12.914300+00:00",
-   "detail": "/health transport failure: curl exit 28: curl: (28) Connection timed out after 40002 milliseconds; /openapi.json transport failure: curl exit 28: curl: (28) Connection timed out after 40002 milliseconds; /.well-known/x402 transport failure: curl exit 28: curl: (28) Connection timed out after 40002 milliseconds; discovery doc unusable \u2014 route list unknown",
-   "consecutive_failures": 1
-  },
-  {
-   "entity": "svc:route-verdict",
-   "kind": "svc",
-   "service": "route-verdict",
-   "route": null,
-   "status": "recovered",
-   "first_seen": "2026-11-09T11:53:22.282545+00:00",
-   "last_seen": "2026-11-09T15:06:12.914300+00:00",
-   "recovered_at": "2026-11-09T15:06:12.914300+00:00",
-   "detail": "/health transport failure: curl exit 28: curl: (28) Connection timed out after 40002 milliseconds; /openapi.json transport failure: curl exit 28: curl: (28) Connection timed out after 40002 milliseconds; /.well-known/x402 transport failure: curl exit 28: curl: (28) Connection timed out after 40002 milliseconds; discovery doc unusable \u2014 route list unknown",
-   "consecutive_failures": 1
-  },
-  {
-   "entity": "svc:token-verdict",
-   "kind": "svc",
-   "service": "token-verdict",
-   "route": null,
-   "status": "recovered",
-   "first_seen": "2026-11-09T11:53:22.278301+00:00",
-   "last_seen": "2026-11-09T15:06:12.914300+00:00",
-   "recovered_at": "2026-11-09T15:06:12.914300+00:00",
-   "detail": "/health transport failure: curl exit 28: curl: (28) Connection timed out after 40001 milliseconds; /openapi.json transport failure: curl exit 28: curl: (28) Connection timed out after 40001 milliseconds; /.well-known/x402 transport failure: curl exit 28: curl: (28) Connection timed out after 40001 milliseconds; discovery doc unusable \u2014 route list unknown",
-   "consecutive_failures": 1
   }
  ],
  "incidents_window": {
@@ -2267,6 +2147,6 @@
   "label": "Incidents recorded since 2026-10-29",
   "note": "The fleet checker retains only its latest run \u2014 it keeps no 30-day history \u2014 so this rollup covers only the incident log kept beside the checker since 2026-10-29 (the first status-snapshot publish). Nothing earlier is claimed: there is no earlier record to publish.",
   "open": 0,
-  "total_recorded": 74
+  "total_recorded": 64
  }
 }
