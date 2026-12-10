@@ -1,6 +1,6 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-09T23:56:16.216287+00:00",
+ "generated_at": "2026-12-10T01:56:13.753119+00:00",
  "summary": "71/71 routes OK, 5/5 services OK",
  "services": [
   {
@@ -16,7 +16,7 @@
    },
    "dogfood": {
     "status": "OK",
-    "detail": "RouteVerdict verdict=TRUSTED score=90.0 alive=True x402_valid=True"
+    "detail": "RouteVerdict verdict=TRUSTED score=75.0 alive=True x402_valid=True"
    },
    "routes": [
     {
@@ -124,7 +124,7 @@
    },
    "dogfood": {
     "status": "OK",
-    "detail": "RouteVerdict verdict=TRUSTED score=100.0 alive=True x402_valid=True"
+    "detail": "RouteVerdict verdict=TRUSTED score=75.0 alive=True x402_valid=True"
    },
    "routes": [
     {
@@ -160,7 +160,7 @@
    },
    "dogfood": {
     "status": "OK",
-    "detail": "RouteVerdict verdict=TRUSTED score=90.0 alive=True x402_valid=True"
+    "detail": "RouteVerdict verdict=TRUSTED score=75.0 alive=True x402_valid=True"
    },
    "routes": [
     {
@@ -214,7 +214,7 @@
    },
    "dogfood": {
     "status": "OK",
-    "detail": "RouteVerdict verdict=TRUSTED score=100.0 alive=True x402_valid=True"
+    "detail": "RouteVerdict verdict=TRUSTED score=75.0 alive=True x402_valid=True"
    },
    "routes": [
     {
@@ -1258,7 +1258,7 @@
    },
    "dogfood": {
     "status": "OK",
-    "detail": "RouteVerdict verdict=TRUSTED score=90.0 alive=True x402_valid=True"
+    "detail": "RouteVerdict verdict=TRUSTED score=75.0 alive=True x402_valid=True"
    },
    "routes": [
     {
