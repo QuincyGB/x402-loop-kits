@@ -1,6 +1,6 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-10T09:56:12.837339+00:00",
+ "generated_at": "2026-12-10T13:56:16.901147+00:00",
  "summary": "71/71 routes OK, 5/5 services OK",
  "services": [
   {
@@ -71,7 +71,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-09T05:58:59.864146+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 11952 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 11948 chars)"
     },
     {
      "route": "https://token-verdict.verdictrow.com/v1/pre-trade",
