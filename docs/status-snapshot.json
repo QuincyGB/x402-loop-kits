@@ -1,6 +1,6 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-10T03:56:19.093304+00:00",
+ "generated_at": "2026-12-10T05:56:15.544223+00:00",
  "summary": "71/71 routes OK, 5/5 services OK",
  "services": [
   {
@@ -71,7 +71,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-09T05:58:59.864146+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 11944 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 11948 chars)"
     },
     {
      "route": "https://token-verdict.verdictrow.com/v1/pre-trade",
@@ -80,7 +80,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-09T05:58:59.864152+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 10716 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 10712 chars)"
     },
     {
      "route": "https://token-verdict.verdictrow.com/v1/second-opinion",
@@ -89,7 +89,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-09T05:58:59.864157+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 14432 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 14416 chars)"
     },
     {
      "route": "https://token-verdict.verdictrow.com/v1/verdict",
@@ -98,7 +98,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-09T05:58:59.864163+00:00",
-     "detail": "402, Base accept OK (20000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 11092 chars)"
+     "detail": "402, Base accept OK (20000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 11108 chars)"
     },
     {
      "route": "https://token-verdict.verdictrow.com/v1/verdict-watch",
@@ -107,7 +107,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-09T05:58:59.864168+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 15012 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 15000 chars)"
     }
    ]
   },
@@ -143,7 +143,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-09T05:58:59.863770+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 14844 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 14864 chars)"
     }
    ]
   },
@@ -188,7 +188,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-09T05:58:59.863693+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 13252 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 13256 chars)"
     },
     {
      "route": "https://list-smith.verdictrow.com/v1/grade",
@@ -197,7 +197,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-09T05:58:59.863723+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 10684 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 10700 chars)"
     }
    ]
   },
@@ -1322,7 +1322,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-09T05:58:59.863733+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 10712 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 10752 chars)"
     },
     {
      "route": "https://lock-smith.verdictrow.com/v1/approval-watch",
@@ -1331,7 +1331,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-09T05:58:59.863740+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 10056 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 10096 chars)"
     },
     {
      "route": "https://lock-smith.verdictrow.com/v1/audit",
@@ -1340,7 +1340,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-09T05:58:59.863747+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 9768 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 9804 chars)"
     },
     {
      "route": "https://lock-smith.verdictrow.com/v1/contract-check",
@@ -1349,7 +1349,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-09T05:58:59.863753+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 9412 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 9444 chars)"
     },
     {
      "route": "https://lock-smith.verdictrow.com/v1/contract-watch",
@@ -1358,7 +1358,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-09T05:58:59.863759+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 8168 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 8204 chars)"
     },
     {
      "route": "https://lock-smith.verdictrow.com/v1/re-audit",
@@ -1367,7 +1367,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-09T05:58:59.863765+00:00",
-     "detail": "402, Base accept OK (50000 units to payTo) (PAYMENT-REQUIRED header 9596 chars)"
+     "detail": "402, Base accept OK (50000 units to payTo) (PAYMENT-REQUIRED header 9604 chars)"
     }
    ]
   }
