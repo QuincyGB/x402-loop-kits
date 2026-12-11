@@ -1,7 +1,7 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-11T21:56:46.446885+00:00",
- "summary": "71/71 routes OK, 5/5 services OK",
+ "generated_at": "2026-12-11T22:56:53.162521+00:00",
+ "summary": "43/43 routes OK, 5/5 services OK",
  "services": [
   {
    "name": "Token Verdict",
@@ -26,7 +26,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443162+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 11968 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 11892 chars)"
     },
     {
      "route": "/v1/pre-trade",
@@ -35,16 +35,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443171+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 10712 chars)"
-    },
-    {
-     "route": "/v1/second-opinion",
-     "url": "https://token-verdict-production.up.railway.app/v1/second-opinion",
-     "price": "$0.03",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.443180+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 14428 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 10684 chars)"
     },
     {
      "route": "/v1/verdict",
@@ -53,7 +44,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443188+00:00",
-     "detail": "402, Base accept OK (20000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 11092 chars)"
+     "detail": "402, Base accept OK (20000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 11012 chars)"
     },
     {
      "route": "/v1/verdict-watch",
@@ -62,7 +53,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443197+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 14992 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 14916 chars)"
     }
    ]
   },
@@ -146,31 +137,13 @@
    },
    "routes": [
     {
-     "route": "/v1/agent-card-verify",
-     "url": "https://stall-row-production.up.railway.app/v1/agent-card-verify",
-     "price": "$0.005",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442603+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5348 chars)"
-    },
-    {
-     "route": "/v1/alert-pack",
-     "url": "https://stall-row-production.up.railway.app/v1/alert-pack",
-     "price": "$0.1",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442614+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 4944 chars)"
-    },
-    {
      "route": "/v1/allowance-audit",
      "url": "https://stall-row-production.up.railway.app/v1/allowance-audit",
      "price": "$0.005",
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442624+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6896 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6636 chars)"
     },
     {
      "route": "/v1/card-smith",
@@ -179,7 +152,16 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442634+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5448 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5188 chars)"
+    },
+    {
+     "route": "/v1/company-lookup",
+     "url": "https://stall-row-production.up.railway.app/v1/company-lookup",
+     "price": "$0.03",
+     "status": "OK",
+     "checker_class": "OK",
+     "since": "2026-12-11T22:15:52.522893+00:00",
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 9020 chars)"
     },
     {
      "route": "/v1/counterparty-report",
@@ -188,34 +170,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442644+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 7160 chars)"
-    },
-    {
-     "route": "/v1/counterparty-report/batch",
-     "url": "https://stall-row-production.up.railway.app/v1/counterparty-report/batch",
-     "price": "$0.5",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442653+00:00",
-     "detail": "402, Base accept OK (500000 units to payTo) (PAYMENT-REQUIRED header 6244 chars)"
-    },
-    {
-     "route": "/v1/counterparty-report/deep",
-     "url": "https://stall-row-production.up.railway.app/v1/counterparty-report/deep",
-     "price": "$0.25",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442662+00:00",
-     "detail": "402, Base accept OK (250000 units to payTo) (PAYMENT-REQUIRED header 7632 chars)"
-    },
-    {
-     "route": "/v1/counterparty-report/refresh",
-     "url": "https://stall-row-production.up.railway.app/v1/counterparty-report/refresh",
-     "price": "$0.05",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442671+00:00",
-     "detail": "402, Base accept OK (50000 units to payTo) (PAYMENT-REQUIRED header 6712 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 6900 chars)"
     },
     {
      "route": "/v1/counterparty-watch",
@@ -224,7 +179,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442680+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 4804 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 4544 chars)"
     },
     {
      "route": "/v1/due-diligence-pack",
@@ -233,43 +188,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442708+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 6052 chars)"
-    },
-    {
-     "route": "/v1/entitlement-pack",
-     "url": "https://stall-row-production.up.railway.app/v1/entitlement-pack",
-     "price": "$5",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442717+00:00",
-     "detail": "402, Base accept OK (5000000 units to payTo) (PAYMENT-REQUIRED header 4020 chars)"
-    },
-    {
-     "route": "/v1/entitlement-pass",
-     "url": "https://stall-row-production.up.railway.app/v1/entitlement-pass",
-     "price": "$9",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442726+00:00",
-     "detail": "402, Base accept OK (9000000 units to payTo) (PAYMENT-REQUIRED header 4052 chars)"
-    },
-    {
-     "route": "/v1/feed-digest",
-     "url": "https://stall-row-production.up.railway.app/v1/feed-digest",
-     "price": "$0.01",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442736+00:00",
-     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 6148 chars)"
-    },
-    {
-     "route": "/v1/flagged-paytos",
-     "url": "https://stall-row-production.up.railway.app/v1/flagged-paytos",
-     "price": "$0.005",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442744+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5628 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 5792 chars)"
     },
     {
      "route": "/v1/fleet-check",
@@ -278,7 +197,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442753+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 9380 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 9124 chars)"
     },
     {
      "route": "/v1/fleet-check/pack",
@@ -299,31 +218,13 @@
      "detail": "402, Base accept OK (5000000 units to payTo) (PAYMENT-REQUIRED header 3928 chars)"
     },
     {
-     "route": "/v1/fleet-pass-20",
-     "url": "https://stall-row-production.up.railway.app/v1/fleet-pass-20",
-     "price": "$20",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442780+00:00",
-     "detail": "402, Base accept OK (20000000 units to payTo) (PAYMENT-REQUIRED header 4028 chars)"
-    },
-    {
      "route": "/v1/gas-oracle",
      "url": "https://stall-row-production.up.railway.app/v1/gas-oracle",
      "price": "$0.005",
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442789+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5452 chars)"
-    },
-    {
-     "route": "/v1/grade-my-stall",
-     "url": "https://stall-row-production.up.railway.app/v1/grade-my-stall",
-     "price": "$0.005",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442797+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5340 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5196 chars)"
     },
     {
      "route": "/v1/guard",
@@ -332,16 +233,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442807+00:00",
-     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 5328 chars)"
-    },
-    {
-     "route": "/v1/index/changes",
-     "url": "https://stall-row-production.up.railway.app/v1/index/changes",
-     "price": "$0.03",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442831+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 6736 chars)"
+     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 5068 chars)"
     },
     {
      "route": "/v1/index/history",
@@ -350,25 +242,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442840+00:00",
-     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 7616 chars)"
-    },
-    {
-     "route": "/v1/job-scout",
-     "url": "https://stall-row-production.up.railway.app/v1/job-scout",
-     "price": "$0.03",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442849+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5860 chars)"
-    },
-    {
-     "route": "/v1/ledger-dataset",
-     "url": "https://stall-row-production.up.railway.app/v1/ledger-dataset",
-     "price": "$0.03",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442858+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 10056 chars)"
+     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 7356 chars)"
     },
     {
      "route": "/v1/ledger-dataset/full",
@@ -377,7 +251,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442866+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 9684 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 9428 chars)"
     },
     {
      "route": "/v1/liquidity-check",
@@ -386,7 +260,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442875+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 6172 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5916 chars)"
     },
     {
      "route": "/v1/orchestrate",
@@ -395,25 +269,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442885+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 6372 chars)"
-    },
-    {
-     "route": "/v1/orchestrate/deep",
-     "url": "https://stall-row-production.up.railway.app/v1/orchestrate/deep",
-     "price": "$0.25",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442894+00:00",
-     "detail": "402, Base accept OK (250000 units to payTo) (PAYMENT-REQUIRED header 7496 chars)"
-    },
-    {
-     "route": "/v1/page-metadata",
-     "url": "https://stall-row-production.up.railway.app/v1/page-metadata",
-     "price": "$0.005",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442904+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5776 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 6116 chars)"
     },
     {
      "route": "/v1/page-to-markdown",
@@ -422,16 +278,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442913+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 4792 chars)"
-    },
-    {
-     "route": "/v1/page-to-markdown/batch",
-     "url": "https://stall-row-production.up.railway.app/v1/page-to-markdown/batch",
-     "price": "$0.03",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442922+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5620 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 4532 chars)"
     },
     {
      "route": "/v1/payto-pin/verify",
@@ -440,25 +287,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442931+00:00",
-     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 6300 chars)"
-    },
-    {
-     "route": "/v1/physical",
-     "url": "https://stall-row-production.up.railway.app/v1/physical",
-     "price": "$0.03",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442941+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5252 chars)"
-    },
-    {
-     "route": "/v1/pre-trade-guard",
-     "url": "https://stall-row-production.up.railway.app/v1/pre-trade-guard",
-     "price": "$0.005",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442949+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 7100 chars)"
+     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 6040 chars)"
     },
     {
      "route": "/v1/pre-trade-pack",
@@ -467,7 +296,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442957+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 5784 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 5528 chars)"
     },
     {
      "route": "/v1/price-check",
@@ -476,7 +305,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442979+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 6084 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5828 chars)"
     },
     {
      "route": "/v1/receipt-verify",
@@ -485,7 +314,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442988+00:00",
-     "detail": "402, Base accept OK (2000 units to payTo) (PAYMENT-REQUIRED header 6904 chars)"
+     "detail": "402, Base accept OK (2000 units to payTo) (PAYMENT-REQUIRED header 6644 chars)"
     },
     {
      "route": "/v1/recheck",
@@ -494,7 +323,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442999+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 8576 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 8168 chars)"
     },
     {
      "route": "/v1/recheck/pack",
@@ -506,31 +335,13 @@
      "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 4120 chars)"
     },
     {
-     "route": "/v1/recheck/plus",
-     "url": "https://stall-row-production.up.railway.app/v1/recheck/plus",
-     "price": "$0.03",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.443016+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 8332 chars)"
-    },
-    {
-     "route": "/v1/repo-readme",
-     "url": "https://stall-row-production.up.railway.app/v1/repo-readme",
-     "price": "$0.005",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.443025+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 4796 chars)"
-    },
-    {
      "route": "/v1/repo-vitals",
      "url": "https://stall-row-production.up.railway.app/v1/repo-vitals",
      "price": "$0.005",
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443034+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5620 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5364 chars)"
     },
     {
      "route": "/v1/sanctions-check",
@@ -539,34 +350,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443042+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5260 chars)"
-    },
-    {
-     "route": "/v1/score-book",
-     "url": "https://stall-row-production.up.railway.app/v1/score-book",
-     "price": "$0.01",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.443051+00:00",
-     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 4632 chars)"
-    },
-    {
-     "route": "/v1/sign-read",
-     "url": "https://stall-row-production.up.railway.app/v1/sign-read",
-     "price": "$0.01",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.443059+00:00",
-     "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 6332 chars)"
-    },
-    {
-     "route": "/v1/toolkit/pack",
-     "url": "https://stall-row-production.up.railway.app/v1/toolkit/pack",
-     "price": "$0.1",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.443067+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 4368 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5004 chars)"
     },
     {
      "route": "/v1/tube-search",
@@ -575,16 +359,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443076+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6052 chars)"
-    },
-    {
-     "route": "/v1/tube-search/batch",
-     "url": "https://stall-row-production.up.railway.app/v1/tube-search/batch",
-     "price": "$0.03",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.443085+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 6184 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5796 chars)"
     },
     {
      "route": "/v1/tx-decoder",
@@ -593,16 +368,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443094+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6536 chars)"
-    },
-    {
-     "route": "/v1/url-unshorten",
-     "url": "https://stall-row-production.up.railway.app/v1/url-unshorten",
-     "price": "$0.005",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.443102+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5072 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6276 chars)"
     },
     {
      "route": "/v1/video-details",
@@ -611,7 +377,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443112+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6716 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6456 chars)"
     },
     {
      "route": "/v1/video-transcript",
@@ -620,7 +386,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443120+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6188 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5928 chars)"
     },
     {
      "route": "/v1/wallet-ping",
@@ -629,7 +395,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443128+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5520 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 5260 chars)"
     },
     {
      "route": "/v1/wallet-snapshot",
@@ -638,7 +404,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443136+00:00",
-     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6716 chars)"
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 6460 chars)"
     },
     {
      "route": "/v1/wallet-verdict",
@@ -647,16 +413,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443145+00:00",
-     "detail": "402, Base accept OK (20000 units to payTo) (PAYMENT-REQUIRED header 5916 chars)"
-    },
-    {
-     "route": "/v1/watch-subscription",
-     "url": "https://stall-row-production.up.railway.app/v1/watch-subscription",
-     "price": "$0.3",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.443154+00:00",
-     "detail": "402, Base accept OK (300000 units to payTo) (PAYMENT-REQUIRED header 6084 chars)"
+     "detail": "402, Base accept OK (20000 units to payTo) (PAYMENT-REQUIRED header 5656 chars)"
     }
    ]
   },
@@ -683,7 +440,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442530+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 10752 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 10672 chars)"
     },
     {
      "route": "/v1/approval-watch",
@@ -692,7 +449,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442543+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 10132 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 10052 chars)"
     },
     {
      "route": "/v1/audit",
@@ -701,7 +458,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442554+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 9840 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 9760 chars)"
     },
     {
      "route": "/v1/contract-check",
@@ -710,7 +467,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442565+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 9480 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 9400 chars)"
     },
     {
      "route": "/v1/contract-watch",
@@ -719,16 +476,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442575+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 8240 chars)"
-    },
-    {
-     "route": "/v1/re-audit",
-     "url": "https://lock-smith-production.up.railway.app/v1/re-audit",
-     "price": "$0.05",
-     "status": "OK",
-     "checker_class": "OK",
-     "since": "2026-12-10T18:12:36.442584+00:00",
-     "detail": "402, Base accept OK (50000 units to payTo) (PAYMENT-REQUIRED header 9620 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 8160 chars)"
     }
    ]
   }
