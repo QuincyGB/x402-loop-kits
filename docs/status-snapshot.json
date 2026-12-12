@@ -1,6 +1,6 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-12T05:56:41.827507+00:00",
+ "generated_at": "2026-12-12T07:56:20.758189+00:00",
  "summary": "43/43 routes OK, 5/5 services OK",
  "services": [
   {
@@ -53,7 +53,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443197+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 14912 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 14916 chars)"
     }
    ]
   },
