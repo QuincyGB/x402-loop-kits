@@ -1,6 +1,6 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-14T13:56:26.128017+00:00",
+ "generated_at": "2026-12-14T15:56:26.966867+00:00",
  "summary": "43/43 routes OK, 5/5 services OK",
  "services": [
   {
@@ -35,7 +35,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443171+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 6412 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 6416 chars)"
     },
     {
      "route": "/v1/verdict",
@@ -440,7 +440,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442530+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 10672 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 6904 chars)"
     },
     {
      "route": "/v1/approval-watch",
@@ -449,7 +449,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442543+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 10052 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 7120 chars)"
     },
     {
      "route": "/v1/audit",
@@ -458,7 +458,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442554+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 9760 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 7152 chars)"
     },
     {
      "route": "/v1/contract-check",
@@ -467,7 +467,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442565+00:00",
-     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 9400 chars)"
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 7296 chars)"
     },
     {
      "route": "/v1/contract-watch",
@@ -476,7 +476,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442575+00:00",
-     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 8160 chars)"
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 6416 chars)"
     }
    ]
   }
