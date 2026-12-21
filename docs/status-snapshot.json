@@ -1,7 +1,7 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-21T02:03:57.109586+00:00",
- "summary": "56/56 routes OK, 5/5 services OK",
+ "generated_at": "2026-12-21T02:12:31.151294+00:00",
+ "summary": "57/57 routes OK, 5/5 services OK",
  "services": [
   {
    "name": "Token Verdict",
@@ -136,6 +136,15 @@
     "detail": "RouteVerdict verdict=TRUSTED score=90.0 alive=True x402_valid=True"
    },
    "routes": [
+    {
+     "route": "/v1/agent-lookup",
+     "url": "https://stall-row-production.up.railway.app/v1/agent-lookup",
+     "price": "$0.005",
+     "status": "OK",
+     "checker_class": "OK",
+     "since": "2026-12-21T02:14:47.653887+00:00",
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 3760 chars)"
+    },
     {
      "route": "/v1/allowance-audit",
      "url": "https://stall-row-production.up.railway.app/v1/allowance-audit",
