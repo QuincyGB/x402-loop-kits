@@ -1,7 +1,7 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-21T19:56:13.211768+00:00",
- "summary": "57/57 routes OK, 5/5 services OK",
+ "generated_at": "2026-12-21T21:56:13.269814+00:00",
+ "summary": "58/58 routes OK, 5/5 services OK",
  "services": [
   {
    "name": "Token Verdict",
@@ -342,6 +342,15 @@
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442885+00:00",
      "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 5196 chars)"
+    },
+    {
+     "route": "/v1/page-metadata",
+     "url": "https://stall-row-production.up.railway.app/v1/page-metadata",
+     "price": "$0.005",
+     "status": "OK",
+     "checker_class": "OK",
+     "since": "2026-12-21T21:58:14.114970+00:00",
+     "detail": "402, Base accept OK (5000 units to payTo) (PAYMENT-REQUIRED header 4728 chars)"
     },
     {
      "route": "/v1/page-to-markdown",
