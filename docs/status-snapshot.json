@@ -1,7 +1,7 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-25T13:56:16.205557+00:00",
- "summary": "58/58 routes OK, 5/5 services OK",
+ "generated_at": "2026-12-25T15:56:11.944696+00:00",
+ "summary": "61/61 routes OK, 5/5 services OK",
  "services": [
   {
    "name": "Token Verdict",
@@ -117,6 +117,33 @@
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.442511+00:00",
      "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 7228 chars)"
+    },
+    {
+     "route": "/v1/grade-contract",
+     "url": "https://list-smith-production.up.railway.app/v1/grade-contract",
+     "price": "$0.03",
+     "status": "OK",
+     "checker_class": "OK",
+     "since": "2026-12-25T15:58:43.677152+00:00",
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5216 chars)"
+    },
+    {
+     "route": "/v1/grade-repo",
+     "url": "https://list-smith-production.up.railway.app/v1/grade-repo",
+     "price": "$0.03",
+     "status": "OK",
+     "checker_class": "OK",
+     "since": "2026-12-25T15:58:43.677167+00:00",
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 5056 chars)"
+    },
+    {
+     "route": "/v1/grade-wallet",
+     "url": "https://list-smith-production.up.railway.app/v1/grade-wallet",
+     "price": "$0.03",
+     "status": "OK",
+     "checker_class": "OK",
+     "since": "2026-12-25T15:58:43.677180+00:00",
+     "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 4688 chars)"
     }
    ]
   },
