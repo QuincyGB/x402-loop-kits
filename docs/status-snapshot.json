@@ -1,7 +1,7 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-25T15:56:11.944696+00:00",
- "summary": "61/61 routes OK, 5/5 services OK",
+ "generated_at": "2026-12-25T16:56:15.009315+00:00",
+ "summary": "62/62 routes OK, 5/5 services OK",
  "services": [
   {
    "name": "Token Verdict",
@@ -567,6 +567,15 @@
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443145+00:00",
      "detail": "402, Base accept OK (20000 units to payTo) (PAYMENT-REQUIRED header 4784 chars)"
+    },
+    {
+     "route": "/v1/watch-pack",
+     "url": "https://stall-row-production.up.railway.app/v1/watch-pack",
+     "price": "$0.1",
+     "status": "OK",
+     "checker_class": "OK",
+     "since": "2026-12-25T16:58:50.081474+00:00",
+     "detail": "402, Base accept OK (100000 units to payTo) (PAYMENT-REQUIRED header 5652 chars)"
     },
     {
      "route": "/v1/weather-forecast",
