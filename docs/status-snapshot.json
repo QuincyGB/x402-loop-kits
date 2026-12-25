@@ -1,7 +1,7 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-25T19:56:16.653054+00:00",
- "summary": "62/62 routes OK, 5/5 services OK",
+ "generated_at": "2026-12-25T21:56:16.910405+00:00",
+ "summary": "64/64 routes OK, 5/5 services OK",
  "services": [
   {
    "name": "Token Verdict",
@@ -44,7 +44,7 @@
      "status": "OK",
      "checker_class": "OK",
      "since": "2026-12-10T18:12:36.443188+00:00",
-     "detail": "402, Base accept OK (20000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 7328 chars)"
+     "detail": "402, Base accept OK (20000 units to payTo) + Solana accept OK (PAYMENT-REQUIRED header 7324 chars)"
     },
     {
      "route": "/v1/verdict-watch",
@@ -326,6 +326,15 @@
      "detail": "402, Base accept OK (10000 units to payTo) (PAYMENT-REQUIRED header 6092 chars)"
     },
     {
+     "route": "/v1/inspector-daily-pack",
+     "url": "https://stall-row-production.up.railway.app/v1/inspector-daily-pack",
+     "price": "$0.99",
+     "status": "OK",
+     "checker_class": "OK",
+     "since": "2026-12-25T21:58:52.377076+00:00",
+     "detail": "402, Base accept OK (990000 units to payTo) (PAYMENT-REQUIRED header 6224 chars)"
+    },
+    {
      "route": "/v1/ledger-dataset/full",
      "url": "https://stall-row-production.up.railway.app/v1/ledger-dataset/full",
      "price": "$0.1",
@@ -360,6 +369,15 @@
      "checker_class": "OK",
      "since": "2026-12-21T02:06:17.059503+00:00",
      "detail": "402, Base accept OK (30000 units to payTo) (PAYMENT-REQUIRED header 3936 chars)"
+    },
+    {
+     "route": "/v1/morning-digest",
+     "url": "https://stall-row-production.up.railway.app/v1/morning-digest",
+     "price": "$0.25",
+     "status": "OK",
+     "checker_class": "OK",
+     "since": "2026-12-25T21:58:52.377121+00:00",
+     "detail": "402, Base accept OK (250000 units to payTo) (PAYMENT-REQUIRED header 5396 chars)"
     },
     {
      "route": "/v1/orchestrate",
