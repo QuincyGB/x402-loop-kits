@@ -1,6 +1,6 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-25T18:56:15.507542+00:00",
+ "generated_at": "2026-12-25T19:56:16.653054+00:00",
  "summary": "62/62 routes OK, 5/5 services OK",
  "services": [
   {
