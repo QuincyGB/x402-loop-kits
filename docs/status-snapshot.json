@@ -1,7 +1,7 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-26T06:26:22.217985+00:00",
- "summary": "66/66 routes OK, 5/5 services OK, 1 recovered",
+ "generated_at": "2026-12-26T07:56:19.595242+00:00",
+ "summary": "66/66 routes OK, 5/5 services OK",
  "services": [
   {
    "name": "Token Verdict",
@@ -160,7 +160,7 @@
    },
    "dogfood": {
     "status": "OK",
-    "detail": "RouteVerdict verdict=TRUSTED score=75.0 alive=True x402_valid=True"
+    "detail": "RouteVerdict verdict=TRUSTED score=90.0 alive=True x402_valid=True"
    },
    "routes": [
     {
