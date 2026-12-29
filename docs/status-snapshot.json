@@ -1,6 +1,6 @@
 {
  "schema": "fleet-status/v1",
- "generated_at": "2026-12-29T19:56:17.275681+00:00",
+ "generated_at": "2026-12-29T21:56:16.207295+00:00",
  "summary": "66/66 routes OK, 5/5 services OK",
  "services": [
   {
@@ -700,18 +700,6 @@
    "recovered_at": "2026-12-26T06:26:22.217985+00:00",
    "detail": "RouteVerdict verdict=AVOID score=0.0 alive=False x402_valid=False",
    "consecutive_failures": 1
-  },
-  {
-   "entity": "dogfood:stall-row",
-   "kind": "dogfood",
-   "service": "stall-row",
-   "route": null,
-   "status": "recovered",
-   "first_seen": "2026-11-29T19:58:55.139777+00:00",
-   "last_seen": "2026-11-29T20:26:18.630538+00:00",
-   "recovered_at": "2026-11-29T20:26:18.630538+00:00",
-   "detail": "RouteVerdict verdict=AVOID score=0.0 alive=False x402_valid=False",
-   "consecutive_failures": 1
   }
  ],
  "incidents_window": {
@@ -719,6 +707,6 @@
   "label": "Incidents recorded since 2026-10-29",
   "note": "The fleet checker retains only its latest run \u2014 it keeps no 30-day history \u2014 so this rollup covers only the incident log kept beside the checker since 2026-10-29 (the first status-snapshot publish). Nothing earlier is claimed: there is no earlier record to publish.",
   "open": 0,
-  "total_recorded": 2
+  "total_recorded": 1
  }
 }
